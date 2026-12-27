@@ -1,14 +1,6 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sattva</title>
-<script>
-// Куда ведут карты. Сменился бот — меняем только эту строку.
-var BOT = "sattva_yoga_bot";
-var p = new URLSearchParams(location.search).get("start") || "";
-if (!/^[A-Za-z0-9_-]{1,64}$/.test(p)) p = "";
-var url = "https://t.me/" + BOT + (p ? "?start=" + encodeURIComponent(p) : "");
-location.replace(url);
-</script></head>
+<title>Sattva, йога-студия</title></head>
 <body style="font-family:sans-serif;text-align:center;padding:40px">
-<p>Открываем бота студии…</p><p><a id="a" href="#">Нажмите, если не открылось</a></p>
-<script>document.getElementById("a").href=url;</script>
+<h1>Sattva</h1><p>Йога-студия</p>
+<p><a href="https://t.me/sattva_yoga_bot">Открыть бота студии</a></p>
 </body></html>
