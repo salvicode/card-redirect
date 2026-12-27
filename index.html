@@ -1,6 +1,18 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sattva, йога-студия</title></head>
+<title>Sattva, йога-студия</title>
+<!-- ===== НЕ УДАЛЯТЬ: напечатанные карты ведут сюда с ?start= =====
+     Скрипт ниже должен остаться первым на главной, даже когда здесь появится сайт.
+     Есть start — открываем бота с кодом карты. Нет start — показываем обычную страницу. -->
+<script>
+// Куда ведут карты. Сменился бот — меняем только эту строку (и такую же в k/index.html).
+var BOT = "sattva_yoga_bot";
+var p = new URLSearchParams(location.search).get("start") || "";
+if (/^[A-Za-z0-9_-]{1,64}$/.test(p)) location.replace("https://t.me/" + BOT + "?start=" + encodeURIComponent(p));
+</script>
+<!-- ===== конец блока для карт ===== -->
+</head>
 <body style="font-family:sans-serif;text-align:center;padding:40px">
 <h1>Sattva</h1><p>Йога-студия</p>
-<p><a href="https://t.me/sattva_yoga_bot">Открыть бота студии</a></p>
+<p><a id="a" href="https://t.me/sattva_yoga_bot">Открыть бота студии</a></p>
+<script>if (/^[A-Za-z0-9_-]{1,64}$/.test(p)) document.getElementById("a").href = "https://t.me/" + BOT + "?start=" + encodeURIComponent(p);</script>
 </body></html>
