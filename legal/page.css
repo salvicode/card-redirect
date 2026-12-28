@@ -1,0 +1,17 @@
+/* Страницы о данных: открываются обычной ссылкой, без Telegram. Папку можно целиком положить на другой адрес (scripts/bots.mjs, legal) */
+:root { color-scheme: light dark; --bg: #faf8f4; --card: #fff; --text: #22301c; --soft: #5d6657; --line: #e4e0d6; --link: #41701a; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15180f; --card: #1f241a; --text: #ebeee4; --soft: #a5ad9b; --line: #343b2c; --link: #a9d172; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+main { max-width: 640px; margin: 0 auto; padding: 28px 18px 48px; overflow-wrap: anywhere; }
+.brand { margin: 0 0 6px; color: var(--soft); font-size: 15px; }
+h1 { font-size: 27px; line-height: 1.2; margin: 0 0 14px; text-wrap: balance; }
+h2 { font-size: 19px; line-height: 1.3; margin: 30px 0 6px; }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 10px; padding-left: 20px; }
+li { margin: 0 0 6px; }
+a { color: var(--link); text-underline-offset: 3px; }
+.short { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin: 0 0 8px; }
+.short p:last-child { margin: 0; }
+footer { margin-top: 34px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; }
+a[href^="tel:"] { white-space: nowrap; }
